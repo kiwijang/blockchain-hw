@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chord DHT 模擬</title>
+    <script src="chart.js"></script>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 2em;
+      }
+      canvas {
+        margin-bottom: 2em;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Chord DHT 模擬</h2>
+    <button onclick="runSimulation()">執行模擬</button>
+    <div>
+      <canvas id="keyDistChart" width="600" height="300"></canvas>
+      <canvas id="hopDistChart" width="600" height="300"></canvas>
+    </div>
+    <div
+      id="infoArea"
+      style="
+        background: #f9f9f9;
+        border: 1px solid #ccc;
+        padding: 1em;
+        margin: 1em 0;
+      "
+    ></div>
+
+    <script src="chord-sim.js"></script>
+  </body>
+</html>
